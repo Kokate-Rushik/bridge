@@ -1,0 +1,11 @@
+# --- RAG & Agentic AI Stack (Added April 2026) ---
+langchain==1.2.15
+langchain-community==0.3.x
+langchain-ollama==1.1.0
+langchain-text-splitters==0.0.x
+langgraph==0.4.5
+chromadb==1.5.8
+
+# --- API & Web (Added April 2026) ---
+fastapi==0.136.0
+streamlit==1.42.0
